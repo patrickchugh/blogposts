@@ -16,7 +16,7 @@ Plan every slot twice, cluster by venue, queue early, plan to get lost, skip wha
 
 3. **Register under the exact name on your ID.** If the name on your ID does not match the name you registered with, badge pickup will delay you.
 
-4. **Let your AI assistant plan the itinerary.** The catalogue is far too big to work through by hand, and popular sessions fill up fast. Use Claude/ChatGPT Browser plugins and give it some context about what kind of sessions you are interested in. Better yet, use the SKILLS.MD file I have included below. After registering your information in the AWS Attendee Portal, get your AI to book your sessions in advance. 
+4. **Let your AI assistant plan the itinerary.** The catalogue is far too big to work through by hand, and popular sessions fill up fast. Use Claude/ChatGPT Browser plugins and give it some context about what kind of sessions you are interested in. Better yet, use the SKILLS.MD file I have included below. After registering your information in the AWS Attendee Portal and linking your AI to your Calendar, get your AI to book your sessions in advance.
 
 5. **Re-check for new events right up to Sunday.** Not everything is published in advance. Some sessions and events are added at the last minute, and some of those are well worth going to. Have your AI assistant check again closer to the date, and by the Sunday before the event starts at the latest.
 
