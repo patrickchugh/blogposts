@@ -1,6 +1,6 @@
 # 30 things I wish I knew before going to AWS re:Invent
 
-AWS re:Invent is enormous. Close to 100,000 oeople, thousands of sessions, and a campus spread across several Las Vegas hotels. The content can be excellent, but how much of it you actually get to depends almost entirely on logistics.
+AWS re:Invent is enormous. Close to 100,000 people, thousands of sessions, and a campus spread across several Las Vegas hotels. The content can be excellent, but how much of it you actually get to depends almost entirely on logistics.
 
 Here is everything I learnt this year attending re:Invent 2026 for the first time as a customer. Most of it learnt the hard way. I am writing it down so that anyone going in future years, including future me, doesn't have to make the same mistakes beforehand.
 
