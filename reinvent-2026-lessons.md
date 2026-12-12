@@ -80,4 +80,4 @@ I have turned this whole list into a skill file, a SKILL.md you can give to your
 
 [Download the re:Invent trip planner SKILL.md](SKILL-MD-LINK)
 
-What would you add
+What would you add? 
